@@ -1,0 +1,41 @@
+Dataset_A,Class_A,Dataset_B,Class_B,Similarity_%
+PlantVillage,Tomato___Bacterial_spot,PlantDoc,Tomato leaf bacterial spot,100.0
+PlantVillage,Tomato___Late_blight,PlantDoc,Tomato leaf late blight,100.0
+PlantVillage,Potato___Early_blight,PlantDoc,Potato leaf early blight,100.0
+PlantVillage,Tomato___Late_blight,PlantCity,tomato_late_blight,100.0
+PlantVillage,Tomato___Leaf_Mold,PlantDoc,Tomato mold leaf,100.0
+PlantVillage,Tomato___Septoria_leaf_spot,PlantDoc,Tomato Septoria leaf spot,100.0
+PlantVillage,Grape___Black_rot,PlantDoc,grape leaf black rot,100.0
+PlantVillage,Potato___Late_blight,PlantDoc,Potato leaf late blight,100.0
+PlantDoc,Corn Gray leaf spot,PlantCity,Corn gray leaf spot,100.0
+PlantDoc,Tomato leaf late blight,PlantCity,tomato_late_blight,100.0
+PlantDoc,Tomato Early blight leaf,PlantCity,tomato_early_blight,100.0
+PlantDoc,Tomato mold leaf,PlantCity,tomato_leaf_mold,100.0
+PlantVillage,Tomato___Early_blight,PlantCity,tomato_early_blight,100.0
+PlantVillage,Tomato___healthy,PlantCity,tomato_healthy_leaf,100.0
+PlantVillage,Tomato___Bacterial_spot,PlantCity,tomato_bacterial_spot,100.0
+PlantVillage,Tomato___Early_blight,PlantDoc,Tomato Early blight leaf,100.0
+PlantVillage,Tomato___Leaf_Mold,PlantCity,tomato_leaf_mold,100.0
+PlantDoc,Tomato leaf bacterial spot,PlantCity,tomato_bacterial_spot,100.0
+PlantVillage,Apple___Black_rot,PlantCity,Apple black_spot,90.3
+PlantDoc,Potato leaf early blight,PlantCity,tomato_early_blight,89.5
+PlantVillage,Potato___Early_blight,PlantDoc,Tomato Early blight leaf,89.5
+PlantVillage,Potato___Early_blight,PlantCity,tomato_early_blight,89.5
+PlantVillage,Tomato___Early_blight,PlantDoc,Potato leaf early blight,89.5
+PlantVillage,Tomato___Late_blight,PlantDoc,Potato leaf late blight,88.9
+PlantVillage,Potato___Late_blight,PlantCity,tomato_late_blight,88.9
+PlantVillage,Potato___Late_blight,PlantDoc,Tomato leaf late blight,88.9
+PlantDoc,Potato leaf late blight,PlantCity,tomato_late_blight,88.9
+PlantVillage,Apple___Black_rot,PlantDoc,grape leaf black rot,86.7
+PlantDoc,Tomato Septoria leaf spot,PlantCity,tomato_septoria_leaf,85.7
+PlantVillage,Potato___healthy,PlantCity,tomato_healthy_leaf,85.7
+PlantVillage,Tomato___Septoria_leaf_spot,PlantCity,tomato_septoria_leaf,85.7
+PlantVillage,Tomato___Tomato_mosaic_virus,PlantDoc,Tomato leaf mosaic virus,84.4
+PlantVillage,Potato___Late_blight,PlantDoc,Potato leaf early blight,81.1
+PlantVillage,Potato___Early_blight,PlantDoc,Potato leaf late blight,81.1
+PlantVillage,Tomato___Late_blight,PlantDoc,Tomato Early blight leaf,81.1
+PlantVillage,Tomato___Late_blight,PlantCity,tomato_early_blight,81.1
+PlantVillage,Tomato___Early_blight,PlantDoc,Tomato leaf late blight,81.1
+PlantVillage,Tomato___Early_blight,PlantCity,tomato_late_blight,81.1
+PlantDoc,Tomato leaf late blight,PlantCity,tomato_early_blight,81.1
+PlantDoc,Tomato Early blight leaf,PlantCity,tomato_late_blight,81.1

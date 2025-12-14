@@ -1,0 +1,19 @@
+# Plant disease datasets (large folders)
+plant village dataset labeleld(claude)/
+PlantCity A Comprehensive Image Based on Multi Cro/
+PlantDoc-Cleaned/
+PlantDoc-Dataset-master/
+PlantVillage-Color Images/
+PlantVillage-Color Images - Copy/
+
+# Common large files
+*.zip
+*.rar
+*.7z
+*.tar
+*.xlsx
+*.parquet
+
+# Python / misc
+__pycache__/
+.env
