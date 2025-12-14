@@ -13,6 +13,7 @@ PlantVillage-Color Images - Copy/
 *.tar
 *.xlsx
 *.parquet
+*.h5
 
 # Python / misc
 __pycache__/
